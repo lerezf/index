@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birds - Deep Dive</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 2em;
+            background: linear-gradient(135deg, #e0f7fa 0%, #fffde4 100%);
+        }
+        h1 {
+            color: #2c3e50;
+            text-shadow: 1px 2px 8px #b2ebf2;
+        }
+        nav {
+            margin-bottom: 2em;
+            background: #b2ebf2;
+            padding: 1em;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+        }
+        nav a {
+            margin-right: 1em;
+            color: #1565c0;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #388e3c;
+        }
+        .bird-list {
+            margin-top: 1em;
+        }
+        .bird-item {
+            margin-bottom: 2em;
+            padding: 1em;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+            border-left: 8px solid #b2ebf2;
+        }
+        img {
+            max-width: 220px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+        }
+        h2 {
+            margin-top: 0;
+            color: #388e3c;
+        }
+        .section-title {
+            color: #0288d1;
+            margin-bottom: 0.5em;
+        }
+        ul {
+            margin-top: 0.5em;
+        }
+        .bird-icon {
+            font-size: 2em;
+            margin-right: 0.5em;
+            vertical-align: middle;
+        }
+        .header-bg {
+            background: url('https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            padding: 2em;
+            border-radius: 16px;
+            margin-bottom: 2em;
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(44,62,80,0.12);
+        }
+        .header-bg h1, .header-bg p {
+            color: #fff;
+            text-shadow: 1px 2px 8px #388e3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-bg">
+        <h1>🦜 Birds: A Deep Dive</h1>
+        <p>Birds are nature’s marvels—masters of flight, song, and adaptation. Explore the diversity, habitats, and wonders of birds from every corner of the globe.</p>
+    </div>
+    <nav>
+        <a href="#parrot">Parrot</a>
+        <a href="#eagle">Eagle</a>
+        <a href="#penguin">Penguin</a>
+        <a href="#owl">Owl</a>
+        <a href="#hummingbird">Hummingbird</a>
+        <a href="#peacock">Peacock</a>
+        <a href="#albatross">Albatross</a>
+    </nav>
+    <div class="bird-list">
+        <div class="bird-item" id="parrot">
+            <h2><span class="bird-icon">🦜</span>Parrot</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Parrot_in_Tanzania.jpg" alt="Parrot">
+            <p>Parrots are renowned for their vivid plumage and remarkable intelligence. Many species can mimic human speech and sounds.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Found in tropical and subtropical forests, woodlands, and savannas across Central/South America, Africa, Asia, and Australia.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Seeds, nuts, fruits, flowers, and occasionally insects and small animals.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>Some parrots can solve puzzles and use tools.</li>
+                <li>They have zygodactyl feet—two toes forward, two back.</li>
+                <li>Parrots form strong social bonds and mate for life.</li>
+            </ul>
+        </div>
+        <div class="bird-item" id="eagle">
+            <h2><span class="bird-icon">🦅</span>Eagle</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Bald_Eagle_Portrait.jpg" alt="Eagle">
+            <p>Eagles are apex predators with powerful talons and extraordinary eyesight, able to spot prey from miles away.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Open landscapes near water—lakes, rivers, and coasts—across North America, Europe, Asia, and Africa.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Fish, small mammals, reptiles, and other birds.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>Bald eagles can lift prey weighing up to 4 kg.</li>
+                <li>Golden eagles use their speed and agility to hunt in mountainous regions.</li>
+                <li>Eagles build massive nests called eyries, reused for years.</li>
+            </ul>
+        </div>
+        <div class="bird-item" id="penguin">
+            <h2><span class="bird-icon">🐧</span>Penguin</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Penguin_in_Antarctica.jpg" alt="Penguin">
+            <p>Penguins are flightless, aquatic birds adapted to cold climates. Their streamlined bodies make them expert swimmers.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Antarctica and sub-Antarctic islands, with some species in temperate zones of South America, Africa, Australia, and New Zealand.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Fish, squid, krill, and other marine life.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>Emperor penguins endure months of darkness and cold to breed.</li>
+                <li>Penguins communicate with unique vocalizations.</li>
+                <li>They can drink seawater thanks to special glands.</li>
+            </ul>
+        </div>
+        <div class="bird-item" id="owl">
+            <h2><span class="bird-icon">🦉</span>Owl</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bubo_bubo_-_01.jpg" alt="Owl">
+            <p>Owls are nocturnal hunters with silent flight and forward-facing eyes, giving them excellent depth perception.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Forests, grasslands, deserts, and urban areas worldwide.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Small mammals, insects, birds, and reptiles.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>Owls can rotate their heads up to 270 degrees.</li>
+                <li>They have specialized feathers for silent flight.</li>
+                <li>Some species nest in tree hollows or abandoned buildings.</li>
+            </ul>
+        </div>
+        <div class="bird-item" id="hummingbird">
+            <h2><span class="bird-icon">🐦</span>Hummingbird</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Hummingbird_at_feeder.jpg" alt="Hummingbird">
+            <p>Hummingbirds are tiny, agile birds famous for hovering and rapid wingbeats. They are vital pollinators.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Americas—from Alaska to Tierra del Fuego—especially in gardens, forests, and meadows.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Nectar, small insects, and spiders.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>They can beat their wings up to 80 times per second.</li>
+                <li>Some migrate over 3,000 km nonstop.</li>
+                <li>Hummingbirds have the highest metabolism of any bird.</li>
+            </ul>
+        </div>
+        <div class="bird-item" id="peacock">
+            <h2><span class="bird-icon">🦚</span>Peacock</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Peacock_Plumage.jpg" alt="Peacock">
+            <p>Peacocks are celebrated for their spectacular tail feathers, which they fan out in dazzling displays to attract mates.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Native to South Asia, found in forests, farmlands, and gardens.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Seeds, insects, fruits, small reptiles, and plants.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>Only males have the ornate tail feathers.</li>
+                <li>Their calls can be heard over long distances.</li>
+                <li>Peacocks are the national bird of India.</li>
+            </ul>
+        </div>
+        <div class="bird-item" id="albatross">
+            <h2><span class="bird-icon">🕊️</span>Albatross</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Wandering_albatross.jpg" alt="Albatross">
+            <p>Albatrosses are oceanic birds with the largest wingspans of any bird, enabling them to glide for hours over the sea.</p>
+            <h3 class="section-title">Habitat</h3>
+            <p>Southern Ocean and North Pacific, nesting on remote islands.</p>
+            <h3 class="section-title">Diet</h3>
+            <p>Fish, squid, and crustaceans, often caught at the ocean surface.</p>
+            <h3 class="section-title">Interesting Facts</h3>
+            <ul>
+                <li>Wandering albatrosses can have wingspans over 3.5 meters.</li>
+                <li>They spend most of their lives at sea, returning to land only to breed.</li>
+                <li>Albatrosses can sleep while flying.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
